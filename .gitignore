@@ -1,0 +1,53 @@
+# Java / Maven
+target/
+*.class
+*.jar
+*.war
+*.ear
+*.log
+.mvn/
+!.mvn/wrapper/maven-wrapper.properties
+
+# Node / Frontend
+node_modules/
+dist/
+.vite/
+*.local
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env.local
+.env.production
+*.env
+
+# Docker volumes
+postgres_data/
+
+# Secrets and configuration files
+.env.example
+.env.production
+.env.local
+application-secret.yml
+real passwords/API keys
+
+# Secrets / env files
+.env
+.env.*
+!.env.example
+
+# Local secret Spring config
+application-secret.yml
+application-local.yml
